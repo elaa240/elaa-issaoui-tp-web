@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Délice - Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Le Délice</h1>
+            <button id="menuButton">☰</button>
+            <ul id="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">Notre carte</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="accueil" class="hero">
+            <h2>Bienvenue au restaurant Le Délice</h2>
+            <p>Découvrez une cuisine savoureuse et des plats préparés avec passion.</p>
+            <a href="#carte" class="button">Découvrir notre carte</a>
+        </section>
+
+        <section id="carte">
+            <h2>Notre carte</h2>
+
+            <div class="menu-container">
+
+                <article class="dish">
+                    <div class="dish-image">🥗</div>
+                    <h3>Salade fraîche</h3>
+                    <p>Salade, tomates, concombre et fromage.</p>
+                    <strong>15 DT</strong>
+                </article>
+
+                <article class="dish">
+                    <div class="dish-image">🍝</div>
+                    <h3>Pâtes à la crème</h3>
+                    <p>Pâtes, crème fraîche et champignons.</p>
+                    <strong>22 DT</strong>
+                </article>
+
+                <article class="dish">
+                    <div class="dish-image">🍕</div>
+                    <h3>Pizza maison</h3>
+                    <p>Tomates, fromage et légumes.</p>
+                    <strong>25 DT</strong>
+                </article>
+
+                <article class="dish">
+                    <div class="dish-image">🍰</div>
+                    <h3>Gâteau au chocolat</h3>
+                    <p>Un délicieux dessert fait maison.</p>
+                    <strong>12 DT</strong>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos de nous</h2>
+            <p>
+                Le Délice est un restaurant fictif qui propose
+                des plats délicieux préparés avec des ingrédients frais.
+                Notre objectif est de vous offrir un moment agréable
+                dans une ambiance chaleureuse.
+            </p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+
+            <form id="reservationForm">
+
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" required>
+
+                <label for="date">Date de réservation</label>
+                <input type="date" id="date" required>
+
+                <label for="personnes">Nombre de personnes</label>
+                <input type="number" id="personnes" min="1" max="20" required>
+
+                <button type="submit">Réserver</button>
+
+            </form>
+
+            <p id="resultat"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Le Délice</h3>
+        <p>Horaires : du mardi au dimanche, 12h00 - 23h00</p>
+        <p>Adresse : La Manouba, Tunisie</p>
+        <p>Téléphone : +216 00 000 000</p>
+        <p>© 2026 - Le Délice</p>
+    </footer>
+
+</body>
+</html>

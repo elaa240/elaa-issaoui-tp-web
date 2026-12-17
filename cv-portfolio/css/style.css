@@ -1,0 +1,193 @@
+/* Général */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+/* En-tête */
+header {
+    background-color: #243b55;
+    padding: 15px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a9d6e5;
+}
+
+/* Accueil */
+.accueil {
+    min-height: 450px;
+    background-color: #eaf2f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.accueil h1 {
+    font-size: 42px;
+    color: #243b55;
+    margin: 10px 0;
+}
+
+.accueil h3 {
+    color: #456b8a;
+}
+
+.petit-titre {
+    color: #456b8a;
+    font-weight: bold;
+}
+
+.objectif {
+    margin: 20px 0;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #243b55;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.bouton:hover {
+    background-color: #456b8a;
+}
+
+/* Sections */
+.section {
+    padding: 50px 10%;
+}
+
+.section h2 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 30px;
+}
+
+.section > p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.fond {
+    background-color: #f2f6fa;
+}
+
+/* Cartes */
+.carte {
+    background-color: white;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #dce4ec;
+}
+
+.carte h3 {
+    color: #315675;
+    margin-bottom: 10px;
+}
+
+.carte h4 {
+    margin-top: 15px;
+}
+
+.carte ul {
+    margin-left: 25px;
+}
+
+/* Grille */
+.grille {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.categorie {
+    color: #66839b;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+/* Langues */
+.liste li {
+    margin: 10px 0;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+/* Pied de page */
+footer {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Adaptation aux petits écrans */
+@media screen and (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 15px;
+        gap: 10px;
+    }
+
+    .accueil h1 {
+        font-size: 30px;
+    }
+
+    .grille {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 35px 6%;
+    }
+}

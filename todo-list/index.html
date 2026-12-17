@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Ma To-Do List</h1>
+            <p>Organisez vos tâches facilement !</p>
+        </header>
+
+        <section class="todo-box">
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Ajouter une nouvelle tâche..."
+                >
+                <button type="submit">Ajouter</button>
+            </form>
+
+            <p id="errorMessage"></p>
+
+            <div class="filters">
+                <button data-filter="all" class="active">Toutes</button>
+                <button data-filter="active">Actives</button>
+                <button data-filter="completed">Terminées</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div class="information">
+                <p id="taskCount">0 tâche restante</p>
+                <button id="clearCompleted">Supprimer les terminées</button>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Vos tâches sont sauvegardées automatiquement.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

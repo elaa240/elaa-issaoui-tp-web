@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeefe;
+    color: #30304a;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 70px auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #6256c9;
+    font-size: 38px;
+}
+
+header p {
+    color: #777;
+}
+
+.todo-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #6256c9;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #483ca9;
+}
+
+#errorMessage {
+    color: red;
+    font-size: 14px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    background-color: #eeeefe;
+    color: #6256c9;
+}
+
+.filters button.active {
+    background-color: #6256c9;
+    color: white;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.deleteButton {
+    background-color: #e65c5c;
+}
+
+.information {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.information p {
+    color: #777;
+    font-size: 14px;
+}
+
+#clearCompleted {
+    background-color: #777;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 35px auto;
+    }
+
+    #taskForm {
+        flex-direction: column;
+    }
+
+    .information {
+        flex-direction: column;
+    }
+}

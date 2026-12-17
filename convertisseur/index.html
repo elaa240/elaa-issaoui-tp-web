@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur d'unités</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Convertisseur d'unités</h1>
+            <p>Convertissez facilement vos mesures.</p>
+        </header>
+
+        <section class="converter">
+
+            <label for="category">Catégorie</label>
+            <select id="category">
+                <option value="length">Longueur</option>
+                <option value="mass">Masse</option>
+                <option value="temperature">Température</option>
+            </select>
+
+            <label for="value">Valeur à convertir</label>
+            <input type="number" id="value" placeholder="Saisir une valeur">
+
+            <div class="units">
+
+                <div>
+                    <label for="fromUnit">De</label>
+                    <select id="fromUnit"></select>
+                </div>
+
+                <button id="swapButton" type="button">⇄</button>
+
+                <div>
+                    <label for="toUnit">Vers</label>
+                    <select id="toUnit"></select>
+                </div>
+
+            </div>
+
+            <button id="convertButton" type="button">Convertir</button>
+
+            <div class="result">
+                <h2>Résultat</h2>
+                <p id="result">---</p>
+            </div>
+
+            <p id="errorMessage"></p>
+
+        </section>
+
+        <footer>
+            <p>Convertisseur d'unités - 2026</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf3f4;
+    color: #263b46;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #286b83;
+    font-size: 32px;
+}
+
+header p {
+    color: #777;
+}
+
+.converter {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+.units {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.units button {
+    margin-bottom: 2px;
+    font-size: 22px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #286b83;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #174b60;
+}
+
+#convertButton {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #eaf3f4;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result h2 {
+    color: #286b83;
+}
+
+#result {
+    font-size: 28px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+#errorMessage {
+    color: red;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 30px auto;
+    }
+
+    .converter {
+        padding: 18px;
+    }
+
+    .units {
+        grid-template-columns: 1fr;
+    }
+
+    .units button {
+        justify-self: center;
+        transform: rotate(90deg);
+    }
+}

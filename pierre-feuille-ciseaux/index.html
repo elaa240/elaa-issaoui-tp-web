@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Pierre - Feuille - Ciseaux</h1>
+            <p>Jouez contre l'ordinateur !</p>
+        </header>
+
+        <section class="score">
+            <div>
+                <h3>Joueur</h3>
+                <p id="playerScore">0</p>
+            </div>
+
+            <div>
+                <h3>Ordinateur</h3>
+                <p id="computerScore">0</p>
+            </div>
+        </section>
+
+        <section class="game">
+
+            <h2>Faites votre choix</h2>
+
+            <div class="choices">
+                <button class="choice" data-choice="pierre">
+                    ✊
+                    <span>Pierre</span>
+                </button>
+
+                <button class="choice" data-choice="feuille">
+                    ✋
+                    <span>Feuille</span>
+                </button>
+
+                <button class="choice" data-choice="ciseaux">
+                    ✌️
+                    <span>Ciseaux</span>
+                </button>
+            </div>
+
+            <div class="result">
+                <p id="playerChoice">Votre choix : ?</p>
+                <p id="computerChoice">Choix ordinateur : ?</p>
+                <h2 id="resultMessage">Bonne chance !</h2>
+            </div>
+
+            <button id="resetButton">Rejouer / Réinitialiser</button>
+
+        </section>
+
+        <section class="history">
+            <h2>Historique des manches</h2>
+            <ul id="historyList">
+                <li>Aucune manche jouée.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Amusez-vous bien !</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

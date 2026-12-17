@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf3;
+    color: #333;
+}
+
+header {
+    background-color: #493323;
+    color: white;
+    padding: 15px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #f2bd78;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #f2bd78;
+}
+
+#menuButton {
+    display: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #f5dfc4, #e7bd91);
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #493323;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: #493323;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+section:not(.hero) {
+    padding: 55px 8%;
+}
+
+section h2 {
+    text-align: center;
+    color: #8b542f;
+    margin-bottom: 30px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.dish {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000010;
+    transition: transform 0.3s;
+}
+
+.dish:hover {
+    transform: translateY(-5px);
+}
+
+.dish-image {
+    background-color: #f8ead9;
+    border-radius: 8px;
+    padding: 20px;
+    font-size: 55px;
+}
+
+.dish strong {
+    color: #a35f30;
+    font-size: 20px;
+}
+
+#apropos {
+    background-color: #f5eadc;
+    text-align: center;
+}
+
+#apropos p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font: inherit;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background-color: #8b542f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #493323;
+}
+
+#resultat {
+    text-align: center;
+    color: #28634b;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #493323;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-wrap: wrap;
+    }
+
+    #menuButton {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 15px;
+    }
+
+    nav ul.open {
+        display: flex;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
